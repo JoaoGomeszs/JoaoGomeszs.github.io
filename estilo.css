@@ -1,0 +1,25 @@
+*{box-sizing:border-box}
+:root{--uva:#4b1d6e;--tinta:#35204a;--rosa:#c21f6d;--creme:#fff8fb;--linha:#efd3e4}
+body{margin:0;background:var(--creme);color:var(--tinta);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3,.marca{font-family:ui-rounded,"Segoe UI",system-ui,sans-serif;font-weight:700;line-height:1.2;color:var(--uva);text-wrap:balance}
+a{color:var(--rosa)}
+a:focus-visible{outline:3px solid var(--rosa);outline-offset:3px;border-radius:4px}
+.topo{display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:1040px;margin:0 auto;padding:18px 24px}
+.marca{font-size:18px;text-decoration:none}
+.capa{background:repeating-linear-gradient(115deg,#ff8fc4 0 46px,#ffa9d2 46px 92px);padding:64px 24px 80px;text-align:center}
+.icone{font-size:88px;line-height:1.1}
+.capa h1{font-size:clamp(46px,11vw,92px);margin:8px 0 6px;color:#fff;text-shadow:0 3px 0 #7a2a9c,0 8px 26px #3a0f5a99}
+.capa p{display:inline-block;max-width:32ch;margin:10px auto 0;padding:10px 20px;border-radius:18px;background:#fffffff0;font-size:19px;font-weight:600;line-height:1.4}
+.miolo{max-width:680px;margin:0 auto;padding:12px 24px 64px}
+.miolo h2{font-size:25px;margin:42px 0 8px}
+.miolo h1{font-size:clamp(31px,6vw,42px);margin:16px 0 6px}
+.miolo a{overflow-wrap:anywhere}
+.miolo ul{padding-left:22px}
+.miolo li{margin:7px 0}
+.data{color:#74598a;margin:0 0 24px}
+.resumo{background:#fff;border:2px solid var(--linha);border-radius:20px;padding:8px 24px}
+.tabela{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:1px solid var(--linha)}
+th{color:var(--uva)}
+footer{border-top:1px solid var(--linha);padding:24px;text-align:center;font-size:15px}
